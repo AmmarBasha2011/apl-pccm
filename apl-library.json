@@ -3,7 +3,7 @@
  "package": "pccm",
  "version": "1.0.0",
  "title": "مكتبة pccm للغة APL",
- "description": "مكتبة pccm للغة APL. كلمات عربية للغة APL تلف حزمة pccm.",
+ "description": "إدارة شيفرة C++ من بايثون بأسماء عربية: البناء والربط والتضمين.",
  "entry": "pccm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
